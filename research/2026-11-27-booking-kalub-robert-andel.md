@@ -5,7 +5,7 @@ slug: 2026-11-27-booking-kalub-robert-andel
 desk: blotter
 city: Cottage Grove
 bodies: ["Washington County Jail"]
-status: briefing
+status: filed
 sources:
   - url: https://web1.washingtoncountymn.gov/imageShare/Images/reports/booking/Saturday.pdf
     label: "Adult Daily Book-In Report, start 11/27/2026 7:00 AM, end 11/28/2026 7:00 AM, printed 11/28/2026 07:05:05"
