@@ -5,7 +5,7 @@ slug: 2026-11-10-lake-elmo-elementary-offers
 desk: schools
 city: Lake Elmo
 bodies: ["Stillwater Area Public Schools School Board"]
-status: briefing
+status: filed
 sources:
   - url: https://meetings.boardbook.org/Documents/DownloadPDF/14673791?org=2592
     label: "Old Lake Elmo Elementary School presentation, Nov. 10, 2026"
