@@ -1,0 +1,18 @@
+---
+title: "Jesse Thomas Ellingboe"
+date: 2026-11-28
+desk: blotter
+city: Cottage Grove
+bodies: ["Washington County Jail"]
+sources:
+  - url: https://storageaccountwc.blob.core.windows.net/sheriffpublicdata/reports/booking/Sunday.pdf
+    label: "Adult Daily Book-In Report, start 11/28/2026 7:00 AM, end 11/29/2026 7:00 AM, printed 11/29/2026 07:05:06"
+dollars: null
+votes: null
+status: draft
+ai_generated: true
+briefing: research/2026-11-28-booking-jesse-thomas-ellingboe.md
+charge: "Driving after cancellation of license inimical to public safety"
+---
+
+Washington County booked Jesse Thomas Ellingboe on Nov. 28, accused of driving after cancellation of a license inimical to public safety.
