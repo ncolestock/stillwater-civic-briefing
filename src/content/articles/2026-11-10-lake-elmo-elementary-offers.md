@@ -7,11 +7,10 @@ bodies: ["Stillwater Area Public Schools School Board"]
 sources:
   - url: https://meetings.boardbook.org/Documents/DownloadPDF/14673791?org=2592
     label: "Old Lake Elmo Elementary School presentation, Nov. 10, 2026"
-  - url: https://www.twincities.com/2026/11/25/kwik-trip-purchase-lake-elmo-elementary-school/
-    label: "Pioneer Press tip on Kwik Trip letter of intent"
 dollars: null
 votes: null
-status: draft
+status: published
+checked: "2026-11-29"
 ai_generated: true
 briefing: research/2026-11-10-lake-elmo-elementary-offers.md
 ---
