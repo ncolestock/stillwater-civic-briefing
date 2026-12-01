@@ -25,7 +25,8 @@ sources:
     label: "Payments and Disbursements"
 dollars: null
 votes: null
-status: draft
+status: published
+checked: "2026-12-01"
 ai_generated: true
 briefing: research/2026-12-01-lake-elmo-council.md
 ---
