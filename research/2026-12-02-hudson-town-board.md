@@ -5,7 +5,7 @@ slug: 2026-12-02-hudson-town-board
 desk: meetings
 city: Town of Hudson
 bodies: ["Town of Hudson Board"]
-status: briefing
+status: filed
 sources:
   - url: https://townofhudsonwi.com/wp-content/uploads/2026/11/December-Town-Board-Agenda.pdf
     label: "Town of Hudson-Town Board Meeting Agenda, December 2nd, 2026"
