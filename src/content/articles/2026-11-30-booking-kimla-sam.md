@@ -9,7 +9,8 @@ sources:
     label: "Adult Daily Book-In Report, start 11/30/2026 7:00 AM, end 12/1/2026 7:00 AM, printed 12/01/2026 07:05:05"
 dollars: null
 votes: null
-status: draft
+status: published
+checked: "2026-12-02"
 ai_generated: true
 briefing: research/2026-11-30-booking-kimla-sam.md
 charge: "receiving stolen property"

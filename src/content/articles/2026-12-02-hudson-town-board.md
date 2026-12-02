@@ -9,7 +9,8 @@ sources:
     label: "Town of Hudson-Town Board Meeting Agenda, December 2nd, 2026"
 dollars: null
 votes: null
-status: draft
+status: published
+checked: "2026-12-02"
 ai_generated: true
 briefing: research/2026-12-02-hudson-town-board.md
 upcoming:
