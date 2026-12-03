@@ -5,7 +5,7 @@ slug: 2026-12-03-booking-juan-carlos-aquino
 desk: blotter
 city: Washington County
 bodies: ["Washington County Sheriff"]
-status: briefing
+status: filed
 sources:
   - url: https://web1.washingtoncountymn.gov/imageShare/Images/reports/booking/Thursday.pdf
     label: "Adult Daily Book-In Report, start 12/2/2026 7:00 AM, end 12/3/2026 7:00 AM, printed 12/03/2026 07:05:01"
