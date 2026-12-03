@@ -9,7 +9,8 @@ sources:
     label: "Adult Daily Book-In Report, start 12/2/2026 7:00 AM, end 12/3/2026 7:00 AM, printed 12/03/2026 07:05:01"
 dollars: null
 votes: null
-status: draft
+status: published
+checked: "2026-12-03"
 ai_generated: true
 briefing: research/2026-12-03-booking-trevor-maxwell-sheridan.md
 charge: "Possessing a firearm after a felony and theft"
