@@ -5,7 +5,7 @@ slug: 2026-12-08-oakdale-council
 desk: meetings
 city: Oakdale
 bodies: ["Oakdale City Council"]
-status: briefing
+status: filed
 sources:
   - url: https://www.oakdalemn.gov/AgendaCenter/ViewFile/Agenda/_12082026-934
     label: "City Council Meeting Materials, Dec. 8, 2026"

@@ -5,7 +5,7 @@ slug: 2026-12-08-washington-county-pac
 desk: land
 city: Washington County
 bodies: ["Washington County Planning Advisory Commission", "Board of Adjustment and Appeals"]
-status: briefing
+status: filed
 sources:
   - url: https://www.washingtoncountymn.gov/AgendaCenter/ViewFile/Agenda/_12082026-1989
     label: "Planning Advisory Commission Agenda and Meeting Packet, Dec. 8, 2026"
