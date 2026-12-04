@@ -9,7 +9,8 @@ sources:
     label: "City Council Meeting Materials, Dec. 8, 2026"
 dollars: "$21,866,044 levy"
 votes: null
-status: draft
+status: published
+checked: "2026-12-04"
 ai_generated: true
 briefing: research/2026-12-08-oakdale-council.md
 upcoming:

@@ -9,7 +9,8 @@ sources:
     label: "City Council Workshop Materials, Dec. 8, 2026"
 dollars: null
 votes: null
-status: draft
+status: published
+checked: "2026-12-04"
 ai_generated: true
 briefing: research/2026-12-08-oakdale-workshop.md
 upcoming:
