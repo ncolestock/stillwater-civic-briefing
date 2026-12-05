@@ -5,7 +5,7 @@ slug: 2026-12-08-stillwater-schools-levy
 desk: schools
 city: Stillwater
 bodies: ["Stillwater Area Public Schools School Board"]
-status: briefing
+status: filed
 sources:
   - url: https://meetings.boardbook.org/Public/Agenda/2592?meeting=780333
     label: "Agenda, Truth In Taxation Hearing and Study Session, Dec. 8, 2026"
