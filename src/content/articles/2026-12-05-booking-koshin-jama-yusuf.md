@@ -9,7 +9,8 @@ sources:
     label: "Adult Daily Book-In Report, Start 12/4/2026 7:00 AM End 12/5/2026 7:00 AM, printed 12/05/2026 07:05:08"
 dollars: null
 votes: null
-status: draft
+status: published
+checked: "2026-12-05"
 ai_generated: true
 briefing: research/2026-12-05-booking-koshin-jama-yusuf.md
 charge: "Fifth-degree possession of a controlled substance residual"
