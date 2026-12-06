@@ -5,7 +5,7 @@ slug: 2026-12-09-stillwater-hpc
 desk: land
 city: Stillwater
 bodies: ["Stillwater Heritage Preservation Commission"]
-status: briefing
+status: filed
 sources:
   - url: https://cityofstillwater.granicus.com/AgendaViewer.php?view_id=3&event_id=2652
     label: "HPC agenda, Dec. 9, 2026"
