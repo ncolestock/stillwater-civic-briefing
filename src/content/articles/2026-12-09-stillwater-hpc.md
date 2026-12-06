@@ -13,7 +13,8 @@ sources:
     label: "Staff report CD2026-050 design review, 1024 1st St N"
 dollars: null
 votes: null
-status: draft
+status: published
+checked: "2026-12-06"
 ai_generated: true
 briefing: research/2026-12-09-stillwater-hpc.md
 upcoming:

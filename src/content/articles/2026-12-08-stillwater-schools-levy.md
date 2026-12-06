@@ -11,7 +11,8 @@ sources:
     label: "Downloaded agenda PDF"
 dollars: null
 votes: null
-status: draft
+status: published
+checked: "2026-12-06"
 ai_generated: true
 briefing: research/2026-12-08-stillwater-schools-levy.md
 upcoming:
