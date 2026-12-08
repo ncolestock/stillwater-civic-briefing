@@ -9,7 +9,8 @@ sources:
     label: "Adult Daily Book-In Report, printed Dec. 7, 2026 7:05 a.m. (Start: Dec. 6, 2026 7:00 a.m. End: Dec. 7, 2026 7:00 a.m.)"
 dollars: null
 votes: null
-status: draft
+status: published
+checked: "2026-12-08"
 ai_generated: true
 briefing: research/2026-12-06-booking-aaron-david-prattecke-ross.md
 charge: "Driving under the influence of alcohol"
