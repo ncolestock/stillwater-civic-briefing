@@ -5,7 +5,7 @@ slug: 2026-12-06-booking-keith-william-kamp
 desk: blotter
 city: Washington County
 bodies: ["Washington County Sheriff"]
-status: briefing
+status: filed
 sources:
   - url: https://web1.washingtoncountymn.gov/imageShare/Images/reports/booking/Monday.pdf
     label: "Adult Daily Book-In Report, printed Dec. 7, 2026 7:05 a.m. (Start: Dec. 6, 2026 7:00 a.m. End: Dec. 7, 2026 7:00 a.m.)"
