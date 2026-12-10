@@ -17,6 +17,7 @@ upcoming:
   - when: "2026-11-17 6:00 p.m."
     what: "Oakdale Parks and Recreation Commission"
     where: "Oakdale Discovery Center, 4444 Hadley Ave N"
+    url: https://www.oakdalemn.gov/AgendaCenter/ViewFile/Agenda/_11172026-930
 ---
 
 Oakdale's Parks and Recreation Commission meets Tuesday night to review the 2027 draft work plan, which includes a 5.5 percent preliminary tax levy.
