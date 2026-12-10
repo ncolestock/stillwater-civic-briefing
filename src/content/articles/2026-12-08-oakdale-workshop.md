@@ -17,6 +17,7 @@ upcoming:
   - when: "2026-12-08 5:00 p.m."
     what: "Oakdale City Council workshop"
     where: "Council Chambers"
+    url: https://www.oakdalemn.gov/AgendaCenter/ViewFile/Agenda/_12082026-933
 ---
 
 Oakdale's city council workshop meets December 8 on city sign concepts that range from $40,000 to $95,000 for welcome and building monuments.

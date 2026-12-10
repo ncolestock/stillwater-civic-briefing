@@ -10,6 +10,7 @@ paper before the audio step finishes.
 from __future__ import annotations
 
 import json
+import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import format_datetime
@@ -66,9 +67,28 @@ def main() -> None:
         if not seconds:
             print(f"skip {path.name}: duration missing")
             continue
+        # Older episode files sometimes lack "date" or "title". Fall back to the
+        # YYYY-MM-DD in the file name so one incomplete file cannot block the deploy.
+        date_str = ep.get("date") or ""
+        if not date_str:
+            m = re.match(r"(\d{4}-\d{2}-\d{2})", path.name)
+            if not m:
+                print(f"skip {path.name}: no date and none in the file name")
+                continue
+            date_str = m.group(1)
+            print(f"{path.name}: no date field, using {date_str} from the file name")
+        if not ep.get("title"):
+            d = datetime.fromisoformat(date_str)
+            kind = "Monday" if "events" in ep.get("guid", "") else (
+                "Wednesday" if "profile" in ep.get("guid", "") else d.strftime("%A")
+            )
+            ep["title"] = f"{kind}, {d.strftime('%B')} {d.day}"
+            print(f"{path.name}: no title field, using '{ep['title']}'")
+        ep.setdefault("summary", "")
+        ep.setdefault("guid", f"stillwater-civic-briefing-{path.stem}")
         ep["_bytes"] = audio.stat().st_size
         ep["_audio_url"] = f"{audio_base}/episodes/{file_name}"
-        ep["_dt"] = datetime.fromisoformat(ep["date"]).replace(tzinfo=timezone.utc)
+        ep["_dt"] = datetime.fromisoformat(date_str).replace(tzinfo=timezone.utc)
         ep["_seconds"] = int(seconds)
         episodes.append(ep)
 

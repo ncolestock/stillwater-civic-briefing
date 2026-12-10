@@ -17,6 +17,7 @@ upcoming:
   - when: "2026-12-08 5:00 p.m."
     what: "Washington County Planning Advisory Commission"
     where: "Washington County Board Room, 14949 62nd Street North, Stillwater"
+    url: https://www.washingtoncountymn.gov/AgendaCenter/ViewFile/Agenda/_12082026-1989
 ---
 
 Washington County's Planning Advisory Commission and Board of Adjustment meet December 8 on a variance for a new house at 38 Moonlight Bay on a lot of about 0.353 acres where the code requires 1.5 acres.

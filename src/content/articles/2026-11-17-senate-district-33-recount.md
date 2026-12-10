@@ -19,6 +19,7 @@ upcoming:
   - when: "2026-11-17 9:00 a.m."
     what: "Senate District 33 Recount"
     where: "Washington County Government Center, 14949 62nd Street North, Stillwater, Room 3700"
+    url: https://www.washingtoncountymn.gov/Calendar.aspx?EID=7523
 ---
 
 Washington County is conducting a recount of the Senate District 33 election on Tuesday at the Government Center in Stillwater.

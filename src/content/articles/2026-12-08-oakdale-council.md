@@ -17,6 +17,7 @@ upcoming:
   - when: "2026-12-08 7:00 p.m."
     what: "Oakdale City Council"
     where: "Council Chambers"
+    url: https://www.oakdalemn.gov/AgendaCenter/ViewFile/Agenda/_12082026-934
 ---
 
 Oakdale's city council meets December 8 on a 2027 property tax levy of $21,866,044, a 7.61 percent increase from $20,319,728 in 2026.
