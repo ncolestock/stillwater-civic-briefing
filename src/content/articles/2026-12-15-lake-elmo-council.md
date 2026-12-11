@@ -9,7 +9,7 @@ sources:
     label: "City Council Meeting agenda and packet, Dec. 15, 2026"
 dollars: 133000000
 votes: null
-status: draft
+status: held
 ai_generated: true
 briefing: research/2026-12-15-lake-elmo-council.md
 upcoming:

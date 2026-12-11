@@ -9,7 +9,8 @@ sources:
     label: "Adult Daily Book-In Report, Start 12/9/2026 7:00 AM End 12/10/2026 7:00 AM, printed 12/10/2026"
 dollars: null
 votes: null
-status: draft
+status: published
+checked: "2026-12-11"
 ai_generated: true
 briefing: research/2026-12-10-booking-alexandra-bree-armstrong.md
 charge: "Operating a motor vehicle under the influence of alcohol and third-degree driving while impaired"

@@ -9,7 +9,8 @@ sources:
     label: "Special City Council Meeting Materials, Dec. 15, 2026"
 dollars: null
 votes: null
-status: draft
+status: published
+checked: "2026-12-11"
 ai_generated: true
 briefing: research/2026-12-15-oakdale-special.md
 upcoming:
