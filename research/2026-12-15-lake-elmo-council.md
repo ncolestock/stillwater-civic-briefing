@@ -5,7 +5,7 @@ slug: 2026-12-15-lake-elmo-council
 desk: meetings
 city: Lake Elmo
 bodies: ["Lake Elmo City Council"]
-status: briefing
+status: filed
 sources:
   - url: https://www.lakeelmo.gov/AgendaCenter/ViewFile/Agenda/_12152026-345
     label: "City Council Meeting agenda and packet, Dec. 15, 2026"

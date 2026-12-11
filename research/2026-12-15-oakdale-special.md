@@ -5,7 +5,7 @@ slug: 2026-12-15-oakdale-special
 desk: meetings
 city: Oakdale
 bodies: ["Oakdale City Council"]
-status: briefing
+status: filed
 sources:
   - url: https://www.oakdalemn.gov/AgendaCenter/ViewFile/Agenda/_12152026-935
     label: "Special City Council Meeting Materials, Dec. 15, 2026"
